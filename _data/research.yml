@@ -21,7 +21,7 @@ positions:
     figure:
       src: "/assets/images/research/audited-discovery.webp"
       alt: "Three panels. A human scientist explores, then statistical control decides what is reported, giving reliable knowledge. An AI agent that explores and reports its own findings leaves 48% false discoveries for people to verify. In audited discovery, the agent explores, an independent audit decides what is reported, and false discoveries fall to 0.5%."
-      caption: "Self-reporting agents against the independent audit (figure from the paper)."
+      caption: "Prior paradigms against independent audit."
       width: 704
       height: 800
     role: "Undergraduate Researcher"
