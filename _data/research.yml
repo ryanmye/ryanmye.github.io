@@ -117,7 +117,8 @@ positions:
       studying early indicators of disease and welfare. I made 3,776 calf annotations,
       built a two-stage posture pipeline (detection, then frozen self-supervised features with
       lightweight classifiers), rebuilt its evaluation for rigor, and benchmarked
-      vision-language models for posture and ear tag recognition.
+      vision-language models for posture and ear tag recognition. A first-author poster on
+      earlier results was presented at the ADSA 2026 Annual Meeting.
     focus:
       - title: "Self-supervised vision for livestock monitoring"
         detail: "YOLO11n detection, then frozen DINOv2/DINOv3 features with lightweight classifiers, on 3,776 calf annotations from 14 pens and 6 cameras: F1 0.93 with 300 labels and 0.98 with 2,988, and 0.93 or higher on unseen cameras, calves and days. Self-supervised features beat supervised ImageNet features by 0.11 to 0.12 F1 at 50 to 100 labels"
