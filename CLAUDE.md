@@ -364,7 +364,7 @@ Homepage and CV display fields (`homepage: true` and `cv: true` on all three):
 - `cv_bullets` — array of resume-style bullet points for CV
 
 ### _data/news.yml
-The homepage **Updates** list (the section is called "Updates" everywhere a visitor sees it; the file keeps its name). List of `{date, display?, text}`. `date` (YYYY-MM-DD; use day 01 when only the month is known) sorts the list and fills `<time datetime>`; the date prints as "Mon YYYY" unless `display` is set ("Summer 2026"), which is printed as-is; `text` is Markdown (links allowed). `index.md` shows the three newest. Don't add items that repeat something already on the homepage (the publications list sits right above), e.g. no item for the JDS publication.
+The homepage **Updates** list (the section is called "Updates" everywhere a visitor sees it; the file keeps its name). List of `{date, display?, text}`. `date` (YYYY-MM-DD; use day 01 when only the month is known) sorts the list and fills `<time datetime>`; the date prints as "Mon YYYY" unless `display` is set ("Summer 2026"), which is printed as-is; `text` is Markdown (links allowed). `index.md` shows the three newest. Don't add items that repeat something already on the homepage (the publications list sits right above), e.g. no item for the JDS publication. Exception (Ryan, Dec 2026): awards get an item even when the paper is listed, e.g. the Nov 2026 Best Paper Award, which links to its blog post.
 
 ### Spotify data (not in `_data/`)
 The workflow writes `now-playing.json` to the orphan `spotify-data` branch, never to `main`. Schema:

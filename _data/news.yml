@@ -4,6 +4,9 @@
 # `date` still decides the order). `text` is Markdown.
 # Don't add items that repeat something already on the homepage (the
 # publications list sits right above).
+- date: 2026-11-20
+  text: "Our paper on auditing AI discovery agents won a Best Paper Award at the Agent Evaluation Science Symposium in NYC. [Read the post](/blog/2026/11/23/best-paper-agent-evaluation-science/)."
+
 - date: 2026-09-30
   text: "Released [Worship Rig](https://ryanmye.github.io/worship-rig/), a Mac app that turns a MIDI keyboard into a live keys rig for worship sets."
 
