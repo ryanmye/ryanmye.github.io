@@ -40,7 +40,7 @@ positions:
       most 1.3% for every agent, and most agents lost some true findings in exchange. I
       implemented the tests and the reporting rules, which are standard statistical
       procedures, ran the agent systems (five systems, over 500 runs in 13 test
-      settings), and ran the stress tests. The paper won a <strong>Best Paper Award</strong> at the Agent
+      settings), and ran the stress tests. The paper won a <span class="award">Best Paper Award</span> at the Agent
       Evaluation Science Symposium (New York, November 2026). AIMI Junior Affiliate project.
     focus:
       - title: "The statistical tests"

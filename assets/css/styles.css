@@ -1447,6 +1447,10 @@ main:has(.hero) { padding-top: var(--s-7); }
 
 .study-desc { max-width: var(--measure); }
 
+/* An award named in a description: colored, not bold or underlined
+   (underlined text reads as a link) */
+.award { color: var(--accent-dark); }
+
 .study-more { margin-top: var(--s-4); }
 
 .study-note {
