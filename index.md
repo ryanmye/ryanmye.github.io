@@ -87,7 +87,7 @@ description: "Personal website of Ryan Ye, a computer science student at Cornell
       <h2 class="section-title" id="home-projects">Projects</h2>
       <a class="section-more" href="{{ '/projects/' | relative_url }}">All projects &rarr;</a>
     </div>
-    {% include project_rows.html %}
+    {% include project_rows.html limit=5 %}
   </section>
   </div>
 

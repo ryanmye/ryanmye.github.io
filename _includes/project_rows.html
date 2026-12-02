@@ -16,7 +16,8 @@
     After the featured rows, the projects with a picture come before the
     ones without (each group in file order), so a grid row never pairs a
     picture with a text-only cell that would read as its caption.
-  Usage: {% include project_rows.html %} or {% include project_rows.html details=true heading="h2" %}
+  - limit=N: show only the first N rows (the homepage shows 5).
+  Usage: {% include project_rows.html limit=5 %} or {% include project_rows.html details=true heading="h2" %}
 {%- endcomment -%}
 {%- assign h = include.heading | default: "h3" -%}
 {%- assign featured = site.data.projects.projects | where: "featured", true -%}
@@ -31,7 +32,8 @@
 {%- endif -%}
 {%- assign ordered = featured | concat: rest -%}
 <ul class="rows{% if include.details %} proj-grid{% else %} proj-list{% endif %}" role="list">
-  {% for project in ordered %}
+  {%- assign n = include.limit | default: ordered.size %}
+  {% for project in ordered limit: n %}
   {%- assign media = false -%}
   {%- if include.details and project.image -%}{%- assign media = project.image -%}{%- endif %}
   <li class="row{% if project.featured %} row-featured{% endif %}{% if media %} has-media{% endif %}">
