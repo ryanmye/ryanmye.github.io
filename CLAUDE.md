@@ -33,7 +33,7 @@ bundle exec jekyll build --config _config.yml,_config_prod.yml
 - **Fonts:** Inter 400/600 + italics (body, UI, row and card titles), DM Serif Display (page h1s, section headings, post h2s and the brand), JetBrains Mono (code). All self-hosted in `assets/fonts/` (no Google Fonts); `head.html` preloads the three files every page uses, and a metric-matched local "Inter Fallback" keeps any late swap from moving text.
 - **Design system:** one page width: every page is the 1120px container (plus 24px side padding, 16px on phones) on a 12-column grid, and all content starts at the same left edge except blog posts, whose reading column is centred. Type: 13/15/18/22/28/40/56px (each step at least 20% larger; body 18px, fluid down to 16px on phones). There are no stat-as-hero numerals anywhere (the owner rejected them; do not reintroduce them). Text is measured in em of its own size with one token, `--measure: 34em` (about 70 characters: 612px at 18px, 510px at 15px). Every section heading is DM Serif Display 28px with one hairline above it; sections are 96px apart; items inside a section are 24px apart with no lines. The homepage research cards are the only boxed element. Spacing on a 4px unit. All tokens are custom properties at the top of `styles.css`; see Assets.
 - **Spotify:** GitHub Actions checks every 30 minutes and force-pushes `now-playing.json` to the orphan `spotify-data` branch only when `played_at` changed; no commit to main, no deploy
-- **Ruby:** 3.3.6 (`.ruby-version`), gems locked in `Gemfile.lock`. macOS system Ruby 2.6 cannot run this bundle; see README for setup
+- **Ruby:** 3.3.14 (`.ruby-version`; bumped from 3.3.6 in Dec 2026 because GitHub's ubuntu-26.04 runners only offer the latest patch of each series), gems locked in `Gemfile.lock`. macOS system Ruby 2.6 cannot run this bundle; see README for setup
 - **Icons:** inline SVGs via `_includes/icon.html` (no Font Awesome)
 
 ## Directory Tree
@@ -44,7 +44,7 @@ bundle exec jekyll build --config _config.yml,_config_prod.yml
 ├── _config_prod.yml         # Production overrides (disables editor; full exclude list duplicated, see below)
 ├── Gemfile                  # Ruby deps: jekyll 3.x; :development sinatra + mini_magick + rexml; :test html-proofer
 ├── Gemfile.lock             # Committed (arm64-darwin + x86_64-linux platforms)
-├── .ruby-version            # 3.3.6, read by ruby/setup-ruby in CI
+├── .ruby-version            # 3.3.14, read by ruby/setup-ruby in CI
 ├── .gitignore
 ├── CLAUDE.md                # This file (excluded from Jekyll build)
 ├── robots.txt               # Anti-AI crawler rules (blocks GPTBot, CCBot, etc.)
@@ -164,7 +164,7 @@ Production overlay (used in CI build). Overrides:
 - The full exclude list from `_config.yml` (kept in sync by hand) plus `editor.md`, `album-editor.md`, `assets/js/editor.js`, `assets/css/editor.css`. A production build contains no `/editor/`, `/album-editor/`, `editor.js`, `editor.css`, or `bin/`.
 
 ### Gemfile / Gemfile.lock / .ruby-version
-Dependencies: `jekyll ~> 3.8` (resolves to 3.10.0), `webrick ~> 1.7`, `kramdown-parser-gfm`, `jekyll-sitemap`, `jekyll-feed`. `:development` group: `sinatra ~> 3.0` (editor API), `mini_magick ~> 4.12` (thumbnail generation; requires ImageMagick on PATH — `brew install imagemagick`), `rexml ~> 3.4` (the SVG sanitizer; a bundled gem since Ruby 3.0, so it must be listed to load under Bundler; kramdown also depends on it, so the default group has it anyway). `:test` group: `html-proofer ~> 5.0` (needs Ruby ≥ 3.3). The lockfile is committed with `arm64-darwin` and `x86_64-linux` platforms; run `bundle lock --add-platform <platform>` for a new one. Ruby is pinned to 3.3.6 in `.ruby-version`; CI sets `BUNDLE_WITHOUT` so only the default group installs for deploys.
+Dependencies: `jekyll ~> 3.8` (resolves to 3.10.0), `webrick ~> 1.7`, `kramdown-parser-gfm`, `jekyll-sitemap`, `jekyll-feed`. `:development` group: `sinatra ~> 3.0` (editor API), `mini_magick ~> 4.12` (thumbnail generation; requires ImageMagick on PATH — `brew install imagemagick`), `rexml ~> 3.4` (the SVG sanitizer; a bundled gem since Ruby 3.0, so it must be listed to load under Bundler; kramdown also depends on it, so the default group has it anyway). `:test` group: `html-proofer ~> 5.0` (needs Ruby ≥ 3.3). The lockfile is committed with `arm64-darwin` and `x86_64-linux` platforms; run `bundle lock --add-platform <platform>` for a new one. Ruby is pinned to 3.3.14 in `.ruby-version`; CI sets `BUNDLE_WITHOUT` so only the default group installs for deploys.
 
 ---
 
@@ -595,7 +595,7 @@ The homepage (through `_includes/spotify_line.html`) fetches `https://raw.github
 ## Architecture & Data Flow
 
 ### Build Pipeline
-`_config.yml` + `_config_prod.yml` (overlay) → Jekyll 3.10 on Ruby 3.3.6 → `_site/`. PRs run `ci.yml` (build + html-proofer); pushes to `main` run `deploy.yml`.
+`_config.yml` + `_config_prod.yml` (overlay) → Jekyll 3.10 on Ruby 3.3.14 → `_site/`. PRs run `ci.yml` (build + html-proofer); pushes to `main` run `deploy.yml`.
 
 ### Page Rendering
 `page.md` → selects layout from front matter → layout includes `head.html`, `navbar.html`, `footer.html` → loads `theme.js` → Liquid reads from `_data/*.yml`

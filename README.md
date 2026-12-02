@@ -14,11 +14,11 @@ content lives in YAML under `_data/`. A local-only editor (the studio, backed by
    brew install rbenv ruby-build imagemagick
    ```
    ImageMagick is only needed for image thumbnails (editor server and `generate_thumbnails.rb`).
-2. Install the Ruby version pinned in `.ruby-version` (currently 3.3.6). With rbenv:
+2. Install the Ruby version pinned in `.ruby-version` (currently 3.3.14). With rbenv:
    ```bash
    echo 'eval "$(rbenv init - zsh)"' >> ~/.zshrc && exec zsh
    rbenv install "$(cat .ruby-version)"   # run inside the repo; rbenv then picks it up automatically
-   ruby -v                                # should print 3.3.6
+   ruby -v                                # should print 3.3.14
    ```
    asdf works too: `asdf plugin add ruby && asdf install ruby "$(cat .ruby-version)"`.
    Do not use the macOS system Ruby (2.6); the lockfile needs Ruby 3.3.
