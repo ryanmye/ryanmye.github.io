@@ -1450,9 +1450,9 @@ main:has(.hero) { padding-top: var(--s-7); }
 
 .study-desc { max-width: var(--measure); }
 
-/* An award named in a description: teal (the one non-brown color), not bold or underlined
+/* An award named in a description: teal (the one non-brown color) and semibold, not or underlined
    (underlined text reads as a link) */
-.award { color: var(--award); }
+.award { color: var(--award); font-weight: 600; }
 
 .study-more { margin-top: var(--s-4); }
 
