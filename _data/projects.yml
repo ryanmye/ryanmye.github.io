@@ -45,7 +45,7 @@ projects:
       - "Ran all experiments on the HPC cluster; built the evaluation harness (logit-probe, two-pass, and generation scoring), data pipeline, and analysis"
 
   - title: "Worship Rig"
-    date: "Sep 2026"
+    date: "Sep 2026 – present"
     featured: true
     short: "A Mac app that turns a MIDI keyboard into a keys rig for worship bands, with its own Web Audio engine, 43 instruments, and a key drone."
     summary: "A Mac app that turns a MIDI keyboard into a keys rig for a worship band. Each song sets up to four sounds, their effects, and a drone in the song's key, played by its own Web Audio engine with **43 instruments** and backed by over 1,000 automated tests."
