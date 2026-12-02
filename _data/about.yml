@@ -30,8 +30,8 @@ intro: |
 # The hero's second paragraph, directly under `intro` (Markdown).
 outside: |
   Outside academics, I play violin in a quartet and serve as a worship team leader in [Cru at Cornell](https://www.crucornell.com).
-  When the weather is nice, I like to throw around a Frisbee; however, the weather is
-  never nice in Ithaca.
+  When the weather is nice, I like to throw around a Frisbee and recently I've been getting
+  into grass volleyball; however, the weather is never nice in Ithaca.
 
 # One sentence opening /cv/.
 cv_summary: "Computer Science undergraduate at Cornell (Class of 2028) doing AI for science research in the Sun Lab, now on agents for scientific discovery; looking for Summer 2027 software engineering internships."
