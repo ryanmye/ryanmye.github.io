@@ -34,8 +34,8 @@ positions:
       most 1.3% for every agent, and most agents lost some true findings in exchange. I
       implemented the tests and the reporting rules, which are standard statistical
       procedures, ran the agent systems (five systems, over 500 runs in 13 test
-      settings), and ran the stress tests. The paper won the Best Paper Award at the Agent
-      Evaluation Science Symposium (New York, November 2026). AIMI Junior Affiliate project.
+      settings), and ran the stress tests. The paper won one of three Best Paper Awards at the
+      Agent Evaluation Science Symposium (New York, November 2026). AIMI Junior Affiliate project.
     focus:
       - title: "The statistical tests"
         detail: "One pre-set randomization test for each of 11 claim types (correlations, group differences, interactions, adjusted associations, trends, and others), each giving a p-value and an e-value. Checked by simulation, across sample sizes, that each test's false-positive rate stays near its nominal level when there is no effect"
@@ -150,7 +150,7 @@ publications:
   - title: "Controlling False Discoveries via Auditing Scientific Agents"
     rank: 1
     authors: "Ziang Liu, Ryan Ye, Yuan Sui, Lauren Hyoseo Yoon, Adriane Otopalik, Yisong Yue, Kristin Branson, Jennifer J. Sun"
-    venue: "Agent Evaluation Science Symposium, New York, 2026 · Best Paper Award"
+    venue: "Agent Evaluation Science Symposium, New York, 2026 · Best Paper Award (one of 3)"
     url: "https://evalscience.org/2026fall-nyc/papers/"
     selected: true
     description: "An audit for AI discovery agents: each reported finding gets one pre-set test on data the agent never saw, and a false discovery rate correction decides what is reported. Across five agents, false findings fell from 18 to 66% to at most 1.3%."
