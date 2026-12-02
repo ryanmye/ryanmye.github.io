@@ -20,7 +20,7 @@ description: "Publications by Ryan Ye: research papers and posters on computer v
 {% assign groups = ranked | group_by: "type" %}
 {% for group in groups %}
 <section class="page-section{% if forloop.first %} page-section-first{% endif %}" aria-labelledby="pubs-{{ group.name | default: 'other' }}">
-  <h2 class="section-title" id="pubs-{{ group.name | default: 'other' }}">{% case group.name %}{% when "review" %}Under review{% when "poster" %}Posters{% when "journal" %}Journal articles{% else %}Other{% endcase %}</h2>
+  <h2 class="section-title" id="pubs-{{ group.name | default: 'other' }}">{% case group.name %}{% when "symposium" %}Symposium papers{% when "review" %}Under review{% when "poster" %}Posters{% when "journal" %}Journal articles{% else %}Other{% endcase %}</h2>
   {% include pub_rows.html pubs=group.items descriptions=true %}
 </section>
 {% endfor %}
