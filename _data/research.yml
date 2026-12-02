@@ -18,6 +18,12 @@ positions:
   - title: "Statistical Validation for Automated Hypothesis Discovery"
     slug: "statistical-validation"
     card_summary: "A separate statistical check on what AI discovery agents report, so only a small, preset share of reported findings are false. I implemented the tests and reporting rules, ran the agents, and stress-tested the check."
+    figure:
+      src: "/assets/images/research/audited-discovery.webp"
+      alt: "Three panels. A human scientist explores, then statistical control decides what is reported, giving reliable knowledge. An AI agent that explores and reports its own findings leaves 48% false discoveries for people to verify. In audited discovery, the agent explores, an independent audit decides what is reported, and false discoveries fall to 0.5%."
+      caption: "Self-reporting agents against the independent audit (figure from the paper)."
+      width: 704
+      height: 800
     role: "Undergraduate Researcher"
     lab: "Sun Lab"
     pi: "Jennifer Sun"
