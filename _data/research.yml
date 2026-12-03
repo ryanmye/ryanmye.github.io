@@ -73,8 +73,7 @@ positions:
     date: "Feb 2026 – present"
     description: |
       A video-based action recognition system that generalizes across 15 independently
-      collected animal behavior datasets, grown from a Kaggle "Multi-Agent Behavior"
-      competition entry. In a shared lab codebase, I designed LoRA fine-tuning of a frozen
+      collected animal behavior datasets. In a shared lab codebase, I designed LoRA fine-tuning of a frozen
       video foundation model with a self-authored kinematic auxiliary loss and wrote and ran
       the 8-stage SLURM chain that took all 15 labs from raw video to evaluated 5-fold
       ensembles; it beat the frozen-backbone baseline on 9 of 15 datasets, and for one lab,
