@@ -41,7 +41,7 @@ positions:
       implemented the tests and the reporting rules, which are standard statistical
       procedures, ran the agent systems (five systems, over 500 runs in 13 test
       settings), and ran the stress tests. The paper won a <span class="award">Best Paper Award</span> at the Agent
-      Evaluation Science Symposium (New York, November 2026). AIMI Junior Affiliate project.
+      Evaluation Science Symposium (New York, November 2026). BURE and AIMI Junior Affiliate project.
     focus:
       - title: "The statistical tests"
         detail: "One pre-set randomization test for each of 11 claim types (correlations, group differences, interactions, adjusted associations, trends, and others), each giving a p-value and an e-value. Checked by simulation, across sample sizes, that each test's false-positive rate stays near its nominal level when there is no effect"
@@ -57,7 +57,7 @@ positions:
     cv: true
     cv_title: "Sun Lab · statistical validation"
     cv_date: "Jun 2026 – present"
-    cv_subtitle: "Statistical validation for automated hypothesis discovery"
+    cv_subtitle: "Statistical validation for automated hypothesis discovery (BURE Fellow, AIMI Junior Affiliate)"
     cv_bullets:
       - "Across five AI discovery agents (500+ runs, 13 test settings with known ground truth), their own reports were 18 to 66% false; the held-out check cut that to at most 1.3% for every agent"
       - "Implemented the check's randomization tests (p- and e-values for 11 claim types) and false discovery rate rules; built the Apptainer sandbox and SLURM runs for the agents"
