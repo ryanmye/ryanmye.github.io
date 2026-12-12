@@ -1,0 +1,19 @@
+{
+  "track": {
+    "name": "Ave Maria",
+    "url": "https://open.spotify.com/track/3tAg5SGPaQmXuLdYlsp7QI",
+    "artists": [
+      {
+        "name": "Michael Bubl\u00e9",
+        "url": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3"
+      }
+    ],
+    "played_at": "2026-12-12T04:01:30.718Z"
+  },
+  "fetched_at": "2026-12-12T08:52:27Z",
+  "context": {
+    "type": "playlist",
+    "name": "a baby is born",
+    "url": "https://open.spotify.com/playlist/7mqLMnoFkyTkOnFp2HXm3d"
+  }
+}
