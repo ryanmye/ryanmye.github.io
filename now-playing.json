@@ -1,0 +1,19 @@
+{
+  "track": {
+    "name": "It's Not Christmas 'Til You Come Home - Recorded At Spotify Studios NYC",
+    "url": "https://open.spotify.com/track/5DoGwwQAlYumpSSlDNMOwY",
+    "artists": [
+      {
+        "name": "Norah Jones",
+        "url": "https://open.spotify.com/artist/2Kx7MNY7cI1ENniW7vT30N"
+      }
+    ],
+    "played_at": "2026-12-19T06:12:32.022Z"
+  },
+  "fetched_at": "2026-12-19T07:07:20Z",
+  "context": {
+    "type": "playlist",
+    "name": "a baby is born",
+    "url": "https://open.spotify.com/playlist/7mqLMnoFkyTkOnFp2HXm3d"
+  }
+}
