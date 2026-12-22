@@ -107,6 +107,24 @@ projects:
       width: 675
       height: 422
 
+  - title: "Ambient"
+    date: "Dec 2026"
+    summary: "A plugin for Worship Rig that plays quiet background music that keeps going by itself: one held chord, a few notes now and then, and in some moods weather recorded outdoors. It never loops; each mood is a small text file you can read and share."
+    context: "Personal project; JavaScript, Worship Rig plugin"
+    description: "It runs in a tab of Worship Rig on a Mac and steps back when you play. Its page lets you listen to short recordings of a few moods and shows how a piece is built."
+    bullets:
+      - "One chord holds underneath and changes one voice at a time; every few minutes a tide raises the music and brings more notes, and no two waves are alike"
+      - "Weather from real outdoor recordings (rain, sea, birds, streets) that can be turned up, down, or left out"
+      - "Every piece is a strand written in four letters, the way DNA is: any word makes one, and the same word always makes the same one. In the plugin a strand can change a little by itself, and two can be crossed"
+      - "Moods are plain text files: change a line, copy one, or paste in a friend's"
+    url: "https://github.com/ryanmye/ambient"
+    site: "https://ryanmye.github.io/ambient/"
+    image:
+      src: "/assets/images/projects/ambient.webp"
+      alt: "The Ambient page: four cloths hanging from a line, labeled Rain, Morning, Night, and Alley, above a play button, volume slider, and timer."
+      width: 1200
+      height: 750
+
   - title: "Traveling Salesman: Conversational Flight Search"
     date: "Mar 2026"
     summary: "Hackathon project: describe a trip in plain language and see matching flights on a 2D map or 3D globe. I built most of the React frontend: the trip planner, the map and globe, and the plan cards, and reworked the chat panel."
