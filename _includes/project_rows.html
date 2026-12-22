@@ -17,11 +17,13 @@
     ones without (each group in file order), so a grid row never pairs a
     picture with a text-only cell that would read as its caption.
   - limit=N: show only the first N rows (the homepage shows 5).
+  - Without details, projects with `homepage: false` are left out.
   Usage: {% include project_rows.html limit=5 %} or {% include project_rows.html details=true heading="h2" %}
 {%- endcomment -%}
 {%- assign h = include.heading | default: "h3" -%}
 {%- assign featured = site.data.projects.projects | where: "featured", true -%}
 {%- assign rest = site.data.projects.projects | where_exp: "p", "p.featured != true" -%}
+{%- unless include.details -%}{%- assign rest = rest | where_exp: "p", "p.homepage != false" -%}{%- endunless -%}
 {%- if include.details -%}
   {%- assign rest_media = "" | split: "" -%}
   {%- assign rest_plain = "" | split: "" -%}
