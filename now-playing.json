@@ -1,0 +1,19 @@
+{
+  "track": {
+    "name": "\u6f14\u5458",
+    "url": "https://open.spotify.com/track/5Sib99jpYybZAicUMETb3h",
+    "artists": [
+      {
+        "name": "Joker Xue",
+        "url": "https://open.spotify.com/artist/1cg0bYpP5e2DNG0RgK2CMN"
+      }
+    ],
+    "played_at": "2026-12-26T13:49:44.787Z"
+  },
+  "fetched_at": "2026-12-26T13:50:52Z",
+  "context": {
+    "type": "playlist",
+    "name": "\u7f8e\u4e3d\u7684\u795e\u8bdd - Live \u7535\u53f0 (2)",
+    "url": "https://open.spotify.com/playlist/47JlDDmtGQg16Vjdu6mZLv"
+  }
+}
