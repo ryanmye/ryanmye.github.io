@@ -1,0 +1,19 @@
+{
+  "track": {
+    "name": "\u4e09\u4eba\u904a",
+    "url": "https://open.spotify.com/track/0ZkoOzNcWkxXaeWzuBFWPU",
+    "artists": [
+      {
+        "name": "Khalil Fong",
+        "url": "https://open.spotify.com/artist/1YrtUPrWcPfgdl9BaD9nhd"
+      }
+    ],
+    "played_at": "2027-01-02T02:22:26.950Z"
+  },
+  "fetched_at": "2027-01-02T14:08:01Z",
+  "context": {
+    "type": "playlist",
+    "name": "mandornb",
+    "url": "https://open.spotify.com/playlist/4fx7axG0d1041gOkUXUnXp"
+  }
+}
